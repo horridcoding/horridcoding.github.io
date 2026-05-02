@@ -1,0 +1,55 @@
+header {
+    background-image: url("assets/emeraldgradientbanner.jpg");
+}
+
+section:nth-of-type(1) {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 2px solid #b0c4d8;
+}
+
+section:nth-of-type(1) aside {
+    flex: 1 1 50%;
+}
+
+section:nth-of-type(1) figure {
+    flex: 1 1 40%;
+    margin: 0;
+    align-self: center;
+    text-align: center;
+}
+
+section:nth-of-type(1) figure img {
+    max-width: 100%;
+}
+
+section:nth-of-type(1) figure figcaption {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+section:nth-of-type(2) {
+    padding: 20px 0;
+}
+
+section:nth-of-type(2) p {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+    section:nth-of-type(1) {
+        flex-direction: column;
+    }
+
+    section:nth-of-type(1) aside {
+        flex: 1 1 100%;
+    }
+
+    section:nth-of-type(1) figure {
+        flex: 1 1 100%;
+    }
+}

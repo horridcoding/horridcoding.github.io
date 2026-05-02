@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap');
+
+html {
+    background: #e0e0e0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #1a1a1a;
+    background: #fff;
+    margin: 0 auto;
+    line-height: 1.6;
+    max-width: 1100px;
+}
+
+header {
+    background: #111;
+    background-image: url("assets/blackgradientbanner.jpg");
+    min-height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+h1 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 2rem;
+    color: #fff;
+    position: absolute;
+    bottom: 25%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    margin: 0;
+}
+
+h1 span {
+    display: block;
+    font-size: 100%;
+    color: #b0c4d8;
+}
+
+nav {
+    background: #111;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav ul li a {
+    display: block;
+    padding: 12px 24px;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 0.85rem;
+}
+
+nav ul li a:hover {
+    background: #333;
+    color: #b0c4d8;
+}
+
+main {
+    padding: 10px 20px;
+}
+
+h2 {
+    font-family: 'Archivo Black', sans-serif;
+    color: #1a1a1a;
+}
+
+section:nth-of-type(1) {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 2px solid #b0c4d8;
+}
+
+section:nth-of-type(1) h2 {
+    flex: 1 1 100%;
+    margin: 0;
+}
+
+section:nth-of-type(1) p {
+    flex: 1 1 50%;
+    font-size: 0.95rem;
+}
+
+section:nth-of-type(1) img {
+    max-width: 35%;
+    align-self: center;
+}
+
+section:nth-of-type(2) {
+    padding: 20px 0;
+}
+
+section:nth-of-type(2) p {
+    font-size: 0.95rem;
+}
+
+article {
+    background: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+}
+
+article h2 {
+    font-size: 1rem;
+    margin: 10px 0 5px 0;
+}
+
+article p {
+    font-size: 0.95rem;
+    color: #333;
+    margin: 0;
+}
+
+footer {
+    background: #111;
+    color: #b0c4d8;
+    text-align: center;
+    padding: 14px 20px;
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    section:nth-of-type(1) {
+        flex-direction: column;
+    }
+
+    section:nth-of-type(1) img {
+        max-width: 100%;
+    }
+
+    section:nth-of-type(1) p {
+        flex: 1 1 100%;
+    }
+}
